@@ -1,0 +1,4 @@
+# MVP core uses only the Python 3.10+ standard library — nothing to install.
+# Optional roadmap extras (uncomment when implemented):
+# openpyxl>=3.1   # .xlsx input/output
+# httpx>=0.27     # optional LLM summary API calls

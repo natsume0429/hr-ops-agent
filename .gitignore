@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+output/
+# Never commit real HR data
+data/*.csv
+!data/attendance_sample.csv
